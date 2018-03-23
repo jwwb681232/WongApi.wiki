@@ -92,4 +92,4 @@ public function boot()
     });
 }
 ```
-根据创建管理员Admin的方法创建Staff
+## 根据创建管理员Admin的方法创建Staff
