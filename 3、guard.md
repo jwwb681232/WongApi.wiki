@@ -80,3 +80,15 @@ class EloquentAdminProvider extends EloquentUserProvider
     }
 }
 ```
+### 添加此EloquentAdminProvider到app/Providers/AuthServiceProvider.php
+```php
+use Auth;
+public function boot()
+{
+    $this->registerPolicies();
+
+    Auth::provider('eloquent-admin', function($app, array $config) {
+        return new EloquentAdminProvider($app['hash'], $config['model']);
+    });
+}
+```
