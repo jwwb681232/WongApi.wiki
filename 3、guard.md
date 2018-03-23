@@ -83,7 +83,7 @@ class EloquentAdminProvider extends EloquentUserProvider
 
 ## 根据创建管理员Admin的方法创建Staff
 
-### 添加此EloquentAdminProvider到app/Providers/AuthServiceProvider.php
+app/Providers/AuthServiceProvider.php
 ```php
 use Auth;
 public function boot()
