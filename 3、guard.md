@@ -90,6 +90,9 @@ public function boot()
     Auth::provider('eloquent-admin', function($app, array $config) {
         return new EloquentAdminProvider($app['hash'], $config['model']);
     });
+    Auth::provider('eloquent-staff', function($app, array $config) {
+        return new EloquentStaffProvider($app['hash'], $config['model']);
+    });
 }
 ```
 ## 根据创建管理员Admin的方法创建Staff
