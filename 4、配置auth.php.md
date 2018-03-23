@@ -15,5 +15,9 @@
         'driver' => 'eloquent-admin',
         'model' => App\Models\Admin::class,
     ],
+    'staff' => [
+        'driver' => 'eloquent-staff',
+        'model' => App\Models\Staff::class,
+    ],
     //...
 ],
