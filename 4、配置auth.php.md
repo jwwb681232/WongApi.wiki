@@ -8,6 +8,10 @@
         'driver' => 'jwt',
         'provider' => 'admin',
     ],
+    'staff' => [
+        'driver' => 'jwt',
+        'provider' => 'staff',
+    ],
     //...
 ],
 'providers' => [
